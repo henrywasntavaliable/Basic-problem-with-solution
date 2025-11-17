@@ -1,0 +1,29 @@
+from graphix import Window, Line, Point, Rectangle, Circle
+def grid():
+    Size = 2000
+    win = Window("Title", Size,Size)
+    for y in range (0,Size,100):
+        for x in range (0,Size,100):
+            print("(",x,",",y,")")
+            tl = Point(x,y)
+            br = Point(x+100,y+100)
+            rec = Rectangle(tl,br)
+            rec.draw(win)
+            rec.fill_colour = "red"
+            
+            
+            
+            center = Point(x+50,y+50)
+            radius = 50
+            cir =  Circle(center,radius)
+            cir.draw(win)
+            cir.fill_colour = "blue"
+            
+            
+            
+            
+            
+    win.get_mouse()
+    win.close()
+    
+grid()
